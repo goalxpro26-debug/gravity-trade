@@ -1,0 +1,57 @@
+images {
+  image: "/art/background.png"
+}
+images {
+  image: "/art/floor.png"
+}
+images {
+  image: "/art/title.png"
+}
+images {
+  image: "/art/car.png"
+}
+images {
+  image: "/art/brake.png"
+}
+images {
+  image: "/art/pillar.png"
+}
+images {
+  image: "/art/parked.png"
+}
+images {
+  image: "/art/coin.png"
+}
+images {
+  image: "/art/lugnut.png"
+}
+images {
+  image: "/art/oil.png"
+}
+images {
+  image: "/art/water.png"
+}
+images {
+  image: "/art/sign.png"
+}
+images {
+  image: "/art/barrier.png"
+}
+images {
+  image: "/art/star.png"
+}
+images {
+  image: "/art/lock.png"
+}
+images {
+  image: "/art/particle.png"
+}
+images {
+  image: "/art/dust.png"
+}
+images {
+  image: "/art/speedline.png"
+}
+images {
+  image: "/art/exit.png"
+}

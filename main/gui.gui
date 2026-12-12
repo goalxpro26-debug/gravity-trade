@@ -1,0 +1,19 @@
+script: "/main/gui.gui_script"
+background_color {
+  x: 0.10
+  y: 0.13
+  z: 0.25
+  w: 1.0
+}
+fonts {
+  name: "default"
+  font: "/builtins/fonts/default.font"
+}
+materials {
+  name: "gui"
+  material: "/builtins/materials/gui.material"
+}
+textures {
+  name: "atlas"
+  texture: "/art/atlas.atlas"
+}

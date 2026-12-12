@@ -1,0 +1,270 @@
+-- Gravity Trade: controller. Owns save data, level flow, GamePix SDK,
+-- music. The view (gui#gui) owns the basement ramp, the car, input
+-- and animations. The game model lives in main/model.lua (pure
+-- logic). All GamePix calls go through main/gpx.lua (pcall-guarded)
+-- so the game runs fine with no SDK / no network.
+local audio = require("main.audio")
+local levels = require("main.levels")
+local gpx = require("main.gpx")
+
+local GUI = "gui#gui"
+-- sys.get_save_file puts the save inside the persistent data root
+-- (/data/.gravitytrade on HTML5, backed by IndexedDB). A bare filename
+-- writes to the in-memory FS root and is lost on page reload.
+local SAVE_FILE = sys.get_save_file("gravitytrade", "gravitytrade.save")
+local SOUNDS = {
+  "sfx_click", "sfx_pickup", "sfx_lugnut", "sfx_scrape", "sfx_oil",
+  "sfx_splash", "sfx_rumor", "sfx_win", "sfx_lose", "sfx_mission",
+  "sfx_tick", "bgm_menu", "bgm_game",
+}
+
+local function fresh_save()
+  return { unlocked = 1, stars = {}, endless_best = 0, muted = false,
+           played_once = false }
+end
+
+local function load_save()
+  local data = sys.load(SAVE_FILE)
+  if type(data) == "table" and type(data.unlocked) == "number" then
+    data.stars = data.stars or {}
+    data.endless_best = data.endless_best or 0
+    data.unlocked = math.max(1, math.min(#levels.LEVELS, data.unlocked))
+    return data
+  end
+  return fresh_save()
+end
+
+local function persist(self)
+  sys.save(SAVE_FILE, self.save)
+end
+
+local function stop_music()
+  audio.stop("bgm_menu")
+  audio.stop("bgm_game")
+end
+
+local function show_title(self)
+  self.screen = "title"
+  self.user_paused = false
+  stop_music()
+  audio.play("bgm_menu")
+  msg.post(GUI, "show_title", {
+    unlocked = self.save.unlocked,
+    stars = self.save.stars,
+    endless_best = self.save.endless_best,
+    muted = self.save.muted,
+  })
+  -- The title screen is up: the game can be shown (GamePix manual
+  -- lifecycle). gpx.loaded() is once-only, so re-showing the title is safe.
+  gpx.loaded()
+end
+
+local function show_levels(self)
+  self.screen = "levels"
+  msg.post(GUI, "show_levels", {
+    unlocked = self.save.unlocked,
+    stars = self.save.stars,
+    muted = self.save.muted,
+  })
+end
+
+local function start_level(self, n, endless, wave)
+  n = math.max(1, math.min(#levels.LEVELS, n or 1))
+  self.level = n
+  self.endless = endless or false
+  self.screen = "play"
+  self.user_paused = false -- a fresh game clears any stale pause state
+  -- NOTE: the level def is NOT passed through the message. The GUI
+  -- rebuilds the same deterministic def from main/levels.lua using
+  -- only the scalars below.
+  stop_music()
+  audio.play("bgm_game")
+  -- First level start is real gameplay start (GamePix manual lifecycle).
+  gpx.game_start()
+  msg.post(GUI, "show_play", {
+    level = n,
+    endless = endless or false,
+    wave = wave or 0,
+    fails = self.endless_fails or 0,
+    muted = self.save.muted,
+  })
+end
+
+function init(self)
+  self.save = load_save()
+  self.muted = self.save.muted or false
+  self.screen = "title"
+  self.ad_paused = false
+  self.user_paused = false
+  self.endless_wave = 1
+  self.endless_fails = 0
+  self.endless_score = 0
+  self.endless_waves = 0
+  audio.register(SOUNDS)
+  audio.set_muted(self.muted)
+  show_title(self)
+end
+
+function update(self, dt)
+  -- GamePix ad pause: the Player fires the SDK pause handler before an ad
+  -- and the resume handler after it (or immediately if no ad could be
+  -- shown / the ad errored). The injected glue sets window.__gpx_paused
+  -- and window.__gpx_hidden; poll once per frame and apply transitions.
+  -- The flags are the source of truth, so a missed event can never leave
+  -- the game stuck paused or muted.
+  local want = gpx.poll_paused()
+  if want and not self.ad_paused then
+    self.ad_paused = true
+    audio.set_muted(true)
+    msg.post(GUI, "ad_pause", {})
+  elseif not want and self.ad_paused then
+    self.ad_paused = false
+    audio.set_muted(self.muted)
+    msg.post(GUI, "ad_resume", {})
+  end
+end
+
+function on_message(self, message_id, message, sender)
+  if message_id == hash("ui_play") then
+    -- First Play tap shows the pre-roll ad (immediate user-input reaction).
+    if not self.save.played_once then
+      self.save.played_once = true
+      persist(self)
+      gpx.show_interstitial()
+    end
+    start_level(self, math.min(self.save.unlocked, #levels.LEVELS), false)
+  elseif message_id == hash("ui_levels") then
+    show_levels(self)
+  elseif message_id == hash("ui_endless") then
+    self.endless_fails = 0
+    self.endless_score = 0
+    self.endless_waves = 0
+    self.endless_wave = 1
+    start_level(self, 1, true, 1)
+  elseif message_id == hash("ui_pick_level") then
+    local n = math.max(1, math.min(#levels.LEVELS, message.level or 1))
+    if n <= self.save.unlocked then
+      start_level(self, n, false)
+    end
+  elseif message_id == hash("ui_howto") then
+    msg.post(GUI, "show_howto", {})
+  elseif message_id == hash("ui_unlock_all") then
+    -- Hidden QA aid: unlock every level so later levels can be
+    -- spot-checked without beating the earlier ones.
+    self.save.unlocked = #levels.LEVELS
+    persist(self)
+    show_title(self)
+  elseif message_id == hash("ui_level_won") then
+    local n = self.level
+    local stars = math.max(1, math.min(3, message.stars or 1))
+    if self.endless then
+      self.endless_waves = self.endless_waves + 1
+      self.endless_score = self.endless_score + (message.score or 0)
+      if self.endless_waves > (self.save.endless_best or 0) then
+        self.save.endless_best = self.endless_waves
+        persist(self)
+      end
+    else
+      if not self.save.stars[n] or stars > self.save.stars[n] then
+        self.save.stars[n] = stars
+      end
+      self.save.unlocked = math.max(self.save.unlocked,
+        math.min(n + 1, #levels.LEVELS))
+      persist(self)
+    end
+    self.screen = "win"
+    gpx.happy_moment("level_complete")
+    stop_music()
+    audio.play("sfx_win")
+    msg.post(GUI, "show_win", {
+      level = n, endless = self.endless,
+      wave = self.endless_wave or 0,
+      waves = self.endless_waves,
+      fails = self.endless_fails,
+      score = message.score or 0,
+      total_score = self.endless_score,
+      stars = stars,
+      has_next = (not self.endless) and n < #levels.LEVELS,
+      mission_ok = message.mission_ok or false,
+      coins = message.coins or 0,
+      scrapes = message.scrapes or 0,
+      time_left = message.time_left or 0,
+      rumor = message.rumor or "-",
+    })
+  elseif message_id == hash("ui_level_lost") then
+    local run_over = false
+    if self.endless then
+      self.endless_fails = self.endless_fails + 1
+      -- Endless run ends on 3 failed waves.
+      if self.endless_fails >= 3 then
+        run_over = true
+        if self.endless_waves > (self.save.endless_best or 0) then
+          self.save.endless_best = self.endless_waves
+          persist(self)
+        end
+      end
+    end
+    self.screen = "lose"
+    gpx.sad_moment(self.endless and "game_over" or "level_failed")
+    stop_music()
+    audio.play("sfx_lose")
+    msg.post(GUI, "show_lose", {
+      level = self.level, endless = self.endless,
+      wave = self.endless_wave or 0,
+      waves = self.endless_waves,
+      fails = self.endless_fails,
+      run_over = run_over,
+      score = message.score or 0,
+      total_score = self.endless_score,
+      best = self.save.endless_best or 0,
+      reason = message.reason,
+      coins = message.coins or 0,
+      scrapes = message.scrapes or 0,
+      dist = message.dist or 0,
+    })
+  elseif message_id == hash("ui_next") then
+    -- Interstitial on level complete: shown when the player taps Next.
+    gpx.show_interstitial()
+    if self.endless then
+      self.endless_wave = (self.endless_wave or 1) + 1
+      start_level(self, 1, true, self.endless_wave)
+    else
+      start_level(self, self.level + 1, false)
+    end
+  elseif message_id == hash("ui_restart") then
+    -- R key mid-wave / pause RESTART / win REPLAY: restart the CURRENT
+    -- wave or level. Unlike ui_retry this must NOT advance the endless
+    -- wave and must NOT count a fail (the fail was never recorded).
+    if self.endless then
+      start_level(self, 1, true, self.endless_wave)
+    else
+      start_level(self, self.level, false)
+    end
+  elseif message_id == hash("ui_retry") then
+    if self.endless then
+      -- A failed wave ends that wave; retry serves the NEXT wave
+      -- (the fail is already counted).
+      self.endless_wave = (self.endless_wave or 1) + 1
+      start_level(self, 1, true, self.endless_wave)
+    else
+      start_level(self, self.level, self.endless)
+    end
+  elseif message_id == hash("ui_quit") then
+    self.user_paused = false
+    show_title(self)
+  elseif message_id == hash("ui_pause") then
+    self.user_paused = true
+    audio.set_muted(true)
+    msg.post(GUI, "show_pause", {})
+  elseif message_id == hash("ui_resume") then
+    self.user_paused = false
+    audio.set_muted(self.muted or self.ad_paused)
+    msg.post(GUI, "hide_pause", {})
+  elseif message_id == hash("ui_mute") then
+    self.muted = not self.muted
+    self.save.muted = self.muted
+    persist(self)
+    audio.set_muted(self.muted or self.ad_paused or self.user_paused)
+    msg.post(GUI, "set_mute", { muted = self.muted })
+  end
+end

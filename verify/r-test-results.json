@@ -1,0 +1,52 @@
+[
+  {
+    "name": "title loads",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"0\",\"speed\":\"0\",\"dist\":\"0\",\"scrapes\":\"0\",\"tim"
+  },
+  {
+    "name": "endless starts wave 1",
+    "ok": true,
+    "detail": "screen=play wave=1 fails=0"
+  },
+  {
+    "name": "car rolls before R",
+    "ok": true,
+    "detail": "dist start=1750 now=1681 wave=1"
+  },
+  {
+    "name": "R keeps the same wave",
+    "ok": true,
+    "detail": "wave before=1 after=1"
+  },
+  {
+    "name": "R counts no fail",
+    "ok": true,
+    "detail": "fails before=0 after=0"
+  },
+  {
+    "name": "R restarts the wave (dist jumps back up)",
+    "ok": true,
+    "detail": "dist before=1681 max after R=1777"
+  },
+  {
+    "name": "R resets the timer",
+    "ok": true,
+    "detail": "time before=41 max after R=42"
+  },
+  {
+    "name": "still on play screen after R",
+    "ok": true,
+    "detail": "screen=play"
+  },
+  {
+    "name": "second R keeps wave + fails",
+    "ok": true,
+    "detail": "wave=1 fails=0"
+  },
+  {
+    "name": "no page/console errors",
+    "ok": true,
+    "detail": ""
+  }
+]

@@ -1,0 +1,6 @@
+boot1 {"screen":"title","level":"0","endless":"0","wave":"0","fails":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"0","mission":"","coins":"0","lug":"0","x":"0","gate":"-","gated":"0","gatex":"0","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","unlocked":"1","ovl":"0","endp":"-","dbg":""}
+after m attempt 0 muted 1
+waiting 20s for IDBFS sync...
+indexedDB databases: /data:21 stores=FILE_DATA FILE_DATA keys=["/data/.Defold","/data/.gravitytrade","/data/.gravitytrade/gravitytrade.save"]
+boot2 after reload muted= 1 {"screen":"title","level":"0","endless":"0","wave":"0","fails":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"1","auto":"0","mission":"","coins":"0","lug":"0","x":"0","gate":"-","gated":"0","gatex":"0","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","unlocked":"1","ovl":"0","endp":"-","dbg":""}
+PROBE PASS save persisted

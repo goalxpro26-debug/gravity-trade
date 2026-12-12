@@ -1,0 +1,337 @@
+[
+  {
+    "name": "page loads, title state reported",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"0\",\"speed\":\"0\",\"dist\":\"0\",\"scrapes\":\"0\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"-\",\"gated\":\"0\",\"gatex\":\"0\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"\"}"
+  },
+  {
+    "name": "canvas non-blank (title screenshot, distinct colors)",
+    "ok": true,
+    "detail": "distinct=1756"
+  },
+  {
+    "name": "GamePix SDK loads (window.GamePix object)",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\"}"
+  },
+  {
+    "name": "GamePix lifecycle/ads/events API present",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\"}"
+  },
+  {
+    "name": "GamePix loaded() reported from Lua at title",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "no GameDistribution residue in page (GD_OPTIONS/gdsdk absent)",
+    "ok": true,
+    "detail": "{\"gdsdk\":\"undefined\",\"gdOptions\":\"undefined\"}"
+  },
+  {
+    "name": "HOW TO PLAY opens overlay (screen stays title)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"0\",\"speed\":\"0\",\"dist\":\"0\",\"scrapes\":\"0\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"-\",\"gated\":\"0\",\"gatex\":\"0\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"1\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:4,ovl:false\"}"
+  },
+  {
+    "name": "GOT IT closes how-to overlay",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"0\",\"speed\":\"0\",\"dist\":\"0\",\"scrapes\":\"0\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"-\",\"gated\":\"0\",\"gatex\":\"0\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "U unlock accepted on title",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"0\",\"speed\":\"0\",\"dist\":\"0\",\"scrapes\":\"0\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"-\",\"gated\":\"0\",\"gatex\":\"0\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "LEVELS opens level select",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"0\",\"speed\":\"0\",\"dist\":\"0\",\"scrapes\":\"0\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"-\",\"gated\":\"0\",\"gatex\":\"0\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:2,ovl:false\"}"
+  },
+  {
+    "name": "level 1 loads (B1 Food Court, 2200m, 35s, car at x=0)",
+    "ok": true,
+    "detail": "level=1 dist=1743 time=31 x=0 mission=Reach the exit at the bottom of the floor"
+  },
+  {
+    "name": "GamePix gameStart() reported from Lua on level start",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "R restarts level 1 (distance/time reset, scrapes cleared)",
+    "ok": true,
+    "detail": "pre dist=895 time=25 scrapes=1 -> dist=1901 time=32 scrapes=0"
+  },
+  {
+    "name": "rumor ramp open skip works (L1 gate open, ramp taken)",
+    "ok": true,
+    "detail": "drive2 rumor=skip gate=open"
+  },
+  {
+    "name": "timer ticks down (game time tracks wall time)",
+    "ok": true,
+    "detail": "time 32 -> 26"
+  },
+  {
+    "name": "car accelerates by gravity (speed past 180)",
+    "ok": true,
+    "detail": "speed=183"
+  },
+  {
+    "name": "brake cuts speed (Space hold drops speed below 130)",
+    "ok": true,
+    "detail": "speed 183 -> 80 braking=1"
+  },
+  {
+    "name": "steer left changes x (long hold moves left)",
+    "ok": true,
+    "detail": "x 0 -> -380 (screen=play)"
+  },
+  {
+    "name": "brake improves turning (sharp braked turn while slowing)",
+    "ok": true,
+    "detail": "x=-380 speed=146 screen=play"
+  },
+  {
+    "name": "steer right changes x",
+    "ok": true,
+    "detail": "x 0 -> 380 (screen=play)"
+  },
+  {
+    "name": "R restarts level 1 (scrapes reset)",
+    "ok": true,
+    "detail": "scrapes=0 dist=1883"
+  },
+  {
+    "name": "autoplay turns on",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"1020\",\"speed\":\"230\",\"dist\":\"1279\",\"scrapes\":\"0\",\"time\":\"29\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"mission\":\"Reach the exit at the bottom of the floor\",\"coins\":\"1\",\"lug\":\"0\",\"x\":\"-241\",\"gate\":\"open\",\"gated\":\"69\",\"gatex\":\"-280\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"restart,scr:play,pau:false,over:false\"}"
+  },
+  {
+    "name": "coin pickup scores (bot collects a coin on L1)",
+    "ok": true,
+    "detail": "coins=2 score=2800"
+  },
+  {
+    "name": "rumor ramp seen by bot run (bonus, not required)",
+    "ok": true,
+    "detail": "rumor=skip sawSkip=true"
+  },
+  {
+    "name": "autoplay wins L1 (reach the exit)",
+    "ok": true,
+    "detail": "screen=win score=2800 stars=3 missionok=1 time=25"
+  },
+  {
+    "name": "L1 reach mission complete",
+    "ok": true,
+    "detail": "mission=Reach the exit at the bottom of the floor missionok=1"
+  },
+  {
+    "name": "NEXT LEVEL starts level 2",
+    "ok": true,
+    "detail": "level=2 mission=Score 1810 or more"
+  },
+  {
+    "name": "level-complete interstitial pauses then resumes (L1->L2)",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "save persisted in-session: unlocked >= 2 after L1 win",
+    "ok": true,
+    "detail": "unlocked=12"
+  },
+  {
+    "name": "level 2 loads (B2 Cinema, gate closed)",
+    "ok": true,
+    "detail": "gate=closed gated=1041 gatex=-280"
+  },
+  {
+    "name": "rumor ramp closed barrier scrapes (gate shut, barrier hit)",
+    "ok": true,
+    "detail": "rumor=blocked scrapes 0 -> 3 gate=closed gated=28"
+  },
+  {
+    "name": "MENU returns to title (from level 2)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"2\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"978\",\"speed\":\"113\",\"dist\":\"1321\",\"scrapes\":\"3\",\"time\":\"26\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Score 1810 or more\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"-379\",\"gate\":\"closed\",\"gated\":\"28\",\"gatex\":\"-280\",\"rumor\":\"blocked\",\"oils\":\"1\",\"spl\":\"1\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"1\",\"slick\":\"1\",\"over\":\"1\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"lose\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "level 1 reloads for the lose test",
+    "ok": true,
+    "detail": "level=1 scrapes=0"
+  },
+  {
+    "name": "3 scrapes fail the level (wall scrape dance)",
+    "ok": true,
+    "detail": "screen=lose scrapes=3"
+  },
+  {
+    "name": "TRY AGAIN restarts level 1 (timer and scrapes reset)",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"380\",\"speed\":\"230\",\"dist\":\"1819\",\"scrapes\":\"0\",\"time\":\"32\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Reach the exit at the bottom of the floor\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"open\",\"gated\":\"609\",\"gatex\":\"-280\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:7,ovl:true\"}"
+  },
+  {
+    "name": "MENU returns to title (after lose test)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"564\",\"speed\":\"230\",\"dist\":\"1635\",\"scrapes\":\"0\",\"time\":\"31\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Reach the exit at the bottom of the floor\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"open\",\"gated\":\"425\",\"gatex\":\"-280\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "U unlock: level 5 loads and plays",
+    "ok": true,
+    "detail": "level=5 mission=Score 2051 or more dist=2547"
+  },
+  {
+    "name": "oil slick slows the car (L5, manual full-speed crossing)",
+    "ok": true,
+    "detail": "sawOil=true oilSlow=true hitSpeed=261 minAfter=220"
+  },
+  {
+    "name": "water pool slicks (L5, full-width flood crossed)",
+    "ok": true,
+    "detail": "sawWater=true spl=1 slick=true"
+  },
+  {
+    "name": "braking does nothing in water (braking=0 while slick)",
+    "ok": true,
+    "detail": "brakeDead=true sawSlick=true"
+  },
+  {
+    "name": "level 5 won by autoplay (score mission)",
+    "ok": true,
+    "detail": "screen=win score=3274 missionok=1 stars=2"
+  },
+  {
+    "name": "win panel LEVELS opens level select",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"5\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"3274\",\"speed\":\"286\",\"dist\":\"0\",\"scrapes\":\"0\",\"time\":\"22\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"mission\":\"Score 2051 or more\",\"coins\":\"1\",\"lug\":\"0\",\"x\":\"-61\",\"gate\":\"open\",\"gated\":\"-1543\",\"gatex\":\"280\",\"rumor\":\"-\",\"oils\":\"1\",\"spl\":\"1\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"1\",\"won\":\"1\",\"stars\":\"2\",\"missionok\":\"1\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:9,ovl:true\"}"
+  },
+  {
+    "name": "U unlock: level 12 loads and plays",
+    "ok": true,
+    "detail": "level=12 mission=Finish with no scrapes dist=3454"
+  },
+  {
+    "name": "level 12 won by autoplay (no-scrape mission)",
+    "ok": true,
+    "detail": "score=4927 stars=3 missionok=1 scrapes=0 time=22"
+  },
+  {
+    "name": "golden lug nut collected by bot on L12 (+250)",
+    "ok": true,
+    "detail": "lug=1 score=4927 coins=4"
+  },
+  {
+    "name": "win panel LEVELS opens level select (L12)",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"4927\",\"speed\":\"384\",\"dist\":\"0\",\"scrapes\":\"0\",\"time\":\"22\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"mission\":\"Finish with no scrapes\",\"coins\":\"4\",\"lug\":\"1\",\"x\":\"172\",\"gate\":\"closed\",\"gated\":\"-2124\",\"gatex\":\"-280\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"1\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"1\",\"won\":\"1\",\"stars\":\"3\",\"missionok\":\"1\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:8,ovl:true\"}"
+  },
+  {
+    "name": "level select BACK returns to title",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"4927\",\"speed\":\"384\",\"dist\":\"0\",\"scrapes\":\"0\",\"time\":\"22\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"mission\":\"Finish with no scrapes\",\"coins\":\"4\",\"lug\":\"1\",\"x\":\"172\",\"gate\":\"closed\",\"gated\":\"-2124\",\"gatex\":\"-280\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"1\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"1\",\"won\":\"1\",\"stars\":\"3\",\"missionok\":\"1\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:13,ovl:false\"}"
+  },
+  {
+    "name": "PLAY starts a level from title",
+    "ok": true,
+    "detail": "level=12"
+  },
+  {
+    "name": "pre-roll interstitial pauses then resumes (first PLAY)",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "pause key pauses in play",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"0\",\"speed\":\"40\",\"dist\":\"3850\",\"scrapes\":\"0\",\"time\":\"35\",\"paused\":\"1\",\"muted\":\"0\",\"auto\":\"1\",\"mission\":\"Finish with no scrapes\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"closed\",\"gated\":\"1732\",\"gatex\":\"-280\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"12\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "pause key resumes in play",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"215\",\"speed\":\"177\",\"dist\":\"3634\",\"scrapes\":\"0\",\"time\":\"33\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"mission\":\"Finish with no scrapes\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"closed\",\"gated\":\"1516\",\"gatex\":\"-280\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "mute toggle flips muted state on title",
+    "ok": true,
+    "detail": "muted 0 -> 1"
+  },
+  {
+    "name": "autoplay off before endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"0\",\"fails\":\"0\",\"score\":\"428\",\"speed\":\"247\",\"dist\":\"3421\",\"scrapes\":\"0\",\"time\":\"32\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Finish with no scrapes\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"66\",\"gate\":\"closed\",\"gated\":\"1303\",\"gatex\":\"-280\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "endless mode starts",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"1\",\"fails\":\"0\",\"score\":\"342\",\"speed\":\"221\",\"dist\":\"1857\",\"scrapes\":\"0\",\"time\":\"42\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Reach the exit at the bottom of the floor\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"open\",\"gated\":\"647\",\"gatex\":\"-280\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:3,ovl:false\"}"
+  },
+  {
+    "name": "endless wave 1 won by autoplay",
+    "ok": true,
+    "detail": "score=2898 wave=1"
+  },
+  {
+    "name": "NEXT FLOOR starts endless wave 2",
+    "ok": true,
+    "detail": "wave=2"
+  },
+  {
+    "name": "endless level-complete interstitial pauses then resumes",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "endless R keeps the same wave (no skip)",
+    "ok": true,
+    "detail": "wave before=2 after=2"
+  },
+  {
+    "name": "endless R counts no fail",
+    "ok": true,
+    "detail": "fails before=0 after=0"
+  },
+  {
+    "name": "endless R restarts the wave (dist + timer reset)",
+    "ok": true,
+    "detail": "dist 1929 -> max 2350, time 42 -> max 45"
+  },
+  {
+    "name": "pause key pauses in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"fails\":\"0\",\"score\":\"342\",\"speed\":\"221\",\"dist\":\"2007\",\"scrapes\":\"0\",\"time\":\"42\",\"paused\":\"1\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Score 1810 or more\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"closed\",\"gated\":\"714\",\"gatex\":\"-280\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"12\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"restart,scr:play,pau:false,over:false\"}"
+  },
+  {
+    "name": "pause key resumes in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"fails\":\"0\",\"score\":\"3087\",\"speed\":\"244\",\"dist\":\"0\",\"scrapes\":\"0\",\"time\":\"33\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Score 1810 or more\",\"coins\":\"2\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"closed\",\"gated\":\"-1295\",\"gatex\":\"-280\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"1\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"1\",\"won\":\"1\",\"stars\":\"3\",\"missionok\":\"1\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"win\",\"dbg\":\"end_level:true,over_before:false\"}"
+  },
+  {
+    "name": "mute toggle flips muted state in endless",
+    "ok": true,
+    "detail": "muted 1 -> 0"
+  },
+  {
+    "name": "endless run ends after 3 failed waves (3 fails)",
+    "ok": true,
+    "detail": "fails=3 screen=lose"
+  },
+  {
+    "name": "run-over NEW RUN restarts endless at wave 1",
+    "ok": true,
+    "detail": "screen=play wave=1"
+  },
+  {
+    "name": "back to title after endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"1\",\"fails\":\"0\",\"score\":\"544\",\"speed\":\"230\",\"dist\":\"1655\",\"scrapes\":\"0\",\"time\":\"41\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Reach the exit at the bottom of the floor\",\"coins\":\"0\",\"lug\":\"0\",\"x\":\"0\",\"gate\":\"open\",\"gated\":\"445\",\"gatex\":\"-280\",\"rumor\":\"-\",\"oils\":\"0\",\"spl\":\"0\",\"braking\":\"0\",\"oil\":\"0\",\"water\":\"0\",\"slick\":\"0\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"unlocked\":\"12\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "no page/console errors (excluding GamePix SDK network noise)",
+    "ok": true,
+    "detail": ""
+  }
+]

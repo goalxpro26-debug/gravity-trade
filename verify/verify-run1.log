@@ -1,0 +1,38 @@
+PASS  page loads, title state reported  [{"screen":"title","level":"0","endless":"0","wave":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"0","mission":"","coins":"0","x":"0","gate":"-","gated":"0","gatex":"0","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":""}]
+PASS  canvas non-blank (title screenshot, distinct colors)  [distinct=1758]
+PASS  GD SDK present (window.gdsdk object)  [{"gdsdk":"object","gdOptions":"object","gameId":"PLACEHOLDER","gdDefold":"object","gdDefoldOnEvent":"function"}]
+PASS  GD_OPTIONS gameId is PLACEHOLDER  [gameId=PLACEHOLDER]
+PASS  GD_DEFOLD.onEvent present  [{"gdsdk":"object","gdOptions":"object","gameId":"PLACEHOLDER","gdDefold":"object","gdDefoldOnEvent":"function"}]
+PASS  SDK_READY in console logs  [logs=log: noMinijuegosSDK false | log: %c %c %c GameDistribution.com HTML5 SDK | Version: 1.43.63 %c %c %c background: #9854d8 background: #6c2ca7 color: #fff; background: #450f78; background: #6c2ca7 background: #9854d8 background: #ffffff | log: %c [developer-event] background: white; color:green; border-radius:3px;padding:6px;font-weight:bold {name: SDK_READY, data: Object, source: core}]
+PASS  HOW TO PLAY opens overlay (screen stays title)  [{"screen":"title","level":"0","endless":"0","wave":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"0","mission":"","coins":"0","x":"0","gate":"-","gated":"0","gatex":"0","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"1","endp":"-","dbg":"hit:4,ovl:false"}]
+PASS  GOT IT closes how-to overlay  [{"screen":"title","level":"0","endless":"0","wave":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"0","mission":"","coins":"0","x":"0","gate":"-","gated":"0","gatex":"0","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":"hit:6,ovl:true"}]
+PASS  U unlock accepted on title  [{"screen":"title","level":"0","endless":"0","wave":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"0","mission":"","coins":"0","x":"0","gate":"-","gated":"0","gatex":"0","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":"hit:6,ovl:true"}]
+PASS  LEVELS opens level select  [{"screen":"levels","level":"0","endless":"0","wave":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"0","mission":"","coins":"0","x":"0","gate":"-","gated":"0","gatex":"0","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":"hit:2,ovl:false"}]
+FAIL  level 1 loads (B1 Food Court, 2200m, 35s, car at x=0)  [level=1 dist=0 time=0 x=0 mission=Reach the exit at the bottom of the floor]
+FAIL  timer ticks down (game time tracks wall time)  [time 0 -> 0]
+FAIL  car accelerates by gravity (speed past 180)  [speed=0]
+PASS  brake cuts speed (Space hold drops speed below 130)  [speed 0 -> 0 braking=0]
+FAIL  steer left changes x (no-brake run moves left)  [x 0 -> 0 (disp 0)]
+FAIL  brake improves turning (braked run turns further)  [no-brake disp=0 braked disp=0 (x 0 -> 0)]
+FAIL  steer right changes x  [x 0 -> 0]
+PASS  R restarts level 1 (scrapes reset)  [scrapes=0 dist=0]
+PASS  autoplay turns on  [{"screen":"play","level":"1","endless":"0","wave":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"1","mission":"Reach the exit at the bottom of the floor","coins":"0","x":"0","gate":"open","gated":"990","gatex":"-280","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":"restart,scr:play,pau:false,over:false"}]
+FAIL  coin pickup scores (bot collects a coin on L1)  [coins=0 score=0]
+FAIL  rumor ramp open skip works (L1 gate open, bot takes it)  [rumor=- dist=0]
+FAIL  autoplay wins L1 (reach the exit)  [screen=play score=0 stars=0 missionok=0 time=0]
+FAIL  L1 reach mission complete  [mission=Reach the exit at the bottom of the floor missionok=0]
+FAIL  NEXT LEVEL starts level 2  [level 1 was lost, not won]
+FAIL  level 2 loads (B2 Cinema, gate closed)  [{"screen":"play","level":"1","endless":"0","wave":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"1","mission":"Reach the exit at the bottom of the floor","coins":"0","x":"0","gate":"open","gated":"990","gatex":"-280","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":"restart,scr:play,pau:false,over:false"}]
+FAIL  rumor ramp closed barrier scrapes (gate shut, barrier hit)  [{"screen":"play","level":"1","endless":"0","wave":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"1","mission":"Reach the exit at the bottom of the floor","coins":"0","x":"0","gate":"open","gated":"990","gatex":"-280","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":"restart,scr:play,pau:false,over:false"}]
+FAIL  MENU returns to title (from level 2)  [{"screen":"play","level":"1","endless":"0","wave":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"1","mission":"Reach the exit at the bottom of the floor","coins":"0","x":"0","gate":"open","gated":"990","gatex":"-280","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":"restart,scr:play,pau:false,over:false"}]
+PASS  level 1 reloads for the lose test  [level=1 scrapes=0]
+FAIL  3 scrapes fail the level (wall scrape dance)  [screen=play scrapes=0]
+FAIL  TRY AGAIN restarts level 1 (timer and scrapes reset)  [{"screen":"play","level":"1","endless":"0","wave":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"0","mission":"Reach the exit at the bottom of the floor","coins":"0","x":"0","gate":"open","gated":"990","gatex":"-280","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":"hit:1,ovl:nil"}]
+VERIFY CRASH: mouse.up: Target page, context or browser has been closed
+    at heldClick (/home/hatch/workspace/defold/projects/gravity-trade/verify/verify.js:70:20)
+    at async guiClick (/home/hatch/workspace/defold/projects/gravity-trade/verify/verify.js:75:3)
+    at async clickExpect (/home/hatch/workspace/defold/projects/gravity-trade/verify/verify.js:80:5)
+    at async backToTitle (/home/hatch/workspace/defold/projects/gravity-trade/verify/verify.js:225:11)
+    at async /home/hatch/workspace/defold/projects/gravity-trade/verify/verify.js:552:7 {
+  log: []
+}

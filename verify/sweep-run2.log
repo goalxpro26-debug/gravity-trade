@@ -1,0 +1,6 @@
+expected bot scores: {"1":2801,"2":3291,"3":2954,"4":3388,"5":3730,"6":3533,"7":4431,"8":4031,"9":4531,"10":4930,"11":4828,"12":4777}
+CONSOLE-ERROR: Failed to load resource: the server responded with a status of 404 (File not found)
+CONSOLE-ERROR: Failed to load resource: the server responded with a status of 404 (File not found)
+title: {"screen":"title","level":"0","endless":"0","wave":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"0","mission":"","coins":"0","x":"0","gate":"-","gated":"0","gatex":"0","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":""}
+unlocked all levels
+CONSOLE-ERROR: The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. Please deliver the response using the HTT

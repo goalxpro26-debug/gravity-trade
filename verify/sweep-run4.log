@@ -1,0 +1,44 @@
+expected bot scores: {"1":2801,"2":3291,"3":2954,"4":3388,"5":3730,"6":3533,"7":4431,"8":4031,"9":4531,"10":4930,"11":4828,"12":4777}
+CONSOLE-ERROR: Failed to load resource: the server responded with a status of 404 (File not found)
+CONSOLE-ERROR: Failed to load resource: the server responded with a status of 404 (File not found)
+title: {"screen":"title","level":"0","endless":"0","wave":"0","score":"0","speed":"0","dist":"0","scrapes":"0","time":"0","paused":"0","muted":"0","auto":"0","mission":"","coins":"0","x":"0","gate":"-","gated":"0","gatex":"0","rumor":"-","oils":"0","spl":"0","braking":"0","oil":"0","water":"0","slick":"0","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":""}
+unlocked all levels
+CONSOLE-ERROR: The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. Please deliver the response using the HTT
+L1 started: dist=1750 time=31 mission=Reach the exit at the bottom of the floor gate=open
+L1 WIN: score=2798 (expected 2801, within 5%) stars=3 missionok=1 coins=2 scrapes=0 rumor=skip time=24
+L2 started: dist=1969 time=32 mission=Score 1810 or more gate=closed
+L2 WIN: score=3190 (expected 3291, within 5%) stars=3 missionok=1 coins=4 scrapes=0 rumor=- time=24
+L3 started: dist=2067 time=32 mission=Finish with no scrapes gate=open
+L3 WIN: score=2949 (expected 2954, within 5%) stars=3 missionok=1 coins=0 scrapes=0 rumor=skip time=24
+L4 started: dist=2261 time=32 mission=Reach the exit at the bottom of the floor gate=closed
+L4 WIN: score=3288 (expected 3388, within 5%) stars=3 missionok=1 coins=2 scrapes=0 rumor=- time=23
+L5 started: dist=2311 time=31 mission=Score 2051 or more gate=open
+L5 WIN: score=3681 (expected 3730, within 5%) stars=3 missionok=1 coins=5 scrapes=0 rumor=- time=23
+L6 started: dist=2434 time=31 mission=Finish with no scrapes gate=closed
+L6 WIN: score=3533 (expected 3533, within 5%) stars=3 missionok=1 coins=2 scrapes=0 rumor=- time=23
+L7 started: dist=2616 time=31 mission=Reach the exit at the bottom of the floor gate=open
+L7 WIN: score=4429 (expected 4431, within 5%) stars=3 missionok=1 coins=7 scrapes=0 rumor=skip time=22
+L8 started: dist=2761 time=31 mission=Score 2217 or more gate=closed
+L8 WIN: score=4028 (expected 4031, within 5%) stars=3 missionok=1 coins=4 scrapes=0 rumor=- time=22
+L9 started: dist=2916 time=31 mission=Finish with no scrapes gate=open
+L9 WIN: score=4380 (expected 4531, within 5%) stars=3 missionok=1 coins=6 scrapes=0 rumor=- time=23
+L10 started: dist=3092 time=31 mission=Reach the exit at the bottom of the floor gate=closed
+L10 WIN: score=4829 (expected 4930, within 5%) stars=3 missionok=1 coins=6 scrapes=0 rumor=- time=22
+L11 started: dist=3211 time=31 mission=Score 2655 or more gate=open
+L11 WIN: score=4828 (expected 4828, within 5%) stars=3 missionok=1 coins=7 scrapes=0 rumor=- time=22
+L12 started: dist=3366 time=31 mission=Finish with no scrapes gate=closed
+L12 WIN: score=4776 (expected 4777, within 5%) stars=3 missionok=1 coins=5 scrapes=0 rumor=- time=22
+
+SWEEP: 12/12 levels won by autoplay, 12/12 scores within 5% of solver
+L1 WIN  score=2798 expected=2801 stars=3 missionok=true coins=2 scrapes=0 rumor=skip time_left=24
+L2 WIN  score=3190 expected=3291 stars=3 missionok=true coins=4 scrapes=0 rumor=- time_left=24
+L3 WIN  score=2949 expected=2954 stars=3 missionok=true coins=0 scrapes=0 rumor=skip time_left=24
+L4 WIN  score=3288 expected=3388 stars=3 missionok=true coins=2 scrapes=0 rumor=- time_left=23
+L5 WIN  score=3681 expected=3730 stars=3 missionok=true coins=5 scrapes=0 rumor=- time_left=23
+L6 WIN  score=3533 expected=3533 stars=3 missionok=true coins=2 scrapes=0 rumor=- time_left=23
+L7 WIN  score=4429 expected=4431 stars=3 missionok=true coins=7 scrapes=0 rumor=skip time_left=22
+L8 WIN  score=4028 expected=4031 stars=3 missionok=true coins=4 scrapes=0 rumor=- time_left=22
+L9 WIN  score=4380 expected=4531 stars=3 missionok=true coins=6 scrapes=0 rumor=- time_left=23
+L10 WIN  score=4829 expected=4930 stars=3 missionok=true coins=6 scrapes=0 rumor=- time_left=22
+L11 WIN  score=4828 expected=4828 stars=3 missionok=true coins=7 scrapes=0 rumor=- time_left=22
+L12 WIN  score=4776 expected=4777 stars=3 missionok=true coins=5 scrapes=0 rumor=- time_left=22
